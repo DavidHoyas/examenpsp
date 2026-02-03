@@ -1,0 +1,1 @@
+/usr/bin/env /usr/lib/jvm/java-17-openjdk-amd64/bin/java @/tmp/cp_87zw7u2fde5xhtoajow28k7py.argfile de.etg.psp.examen.Client.Cliente 
